@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Analizador de Números</title>
+</head>
+
+<body style="background-color: #ba7688; font-family: Arial;">
+
+    <h1>Analizador de Números</h1>
+
+    <form method="post">
+
+        {% csrf_token %}
+
+        <input
+            type="text"
+            name="numeros"
+            placeholder="Ejemplo: 7,10,3"
+        >
+
+        <button type="submit">
+            Analizar
+        </button>
+
+    </form>
+
+    <hr>
+
+    <h3>Resultados</h3>
+
+    <p>Lista ingresada: {{ lista }}</p>
+
+    <p>Suma total: {{ suma }}</p>
+
+    <p>Promedio: {{ promedio }}</p>
+
+    <p>Número mayor: {{ mayor }}</p>
+
+    <p>Número menor: {{ menor }}</p>
+
+    <p>Números pares: {{ pares }}</p>
+
+    <p>Números impares: {{ impares }}</p>
+
+    <p>Números elevados al cuadrado: {{ cuadrados }}</p>
+
+    <p>Mayores que 5: {{ mayores_que_cinco }}</p>
+
+</body>
+</html>
